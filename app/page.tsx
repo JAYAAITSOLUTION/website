@@ -1,5 +1,4 @@
 import { Hero } from "@/components/home/hero";
-import { LogoBar } from "@/components/home/logo-bar";
 import { CybersecuritySolutions } from "@/components/home/cybersecurity-solutions";
 import { Industries } from "@/components/home/industries";
 import { RegulatoryCompliance } from "@/components/home/regulatory-compliance";
@@ -10,7 +9,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <LogoBar />
       <CybersecuritySolutions />
       <Industries />
       <RegulatoryCompliance />

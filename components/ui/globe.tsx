@@ -109,21 +109,29 @@ export function Globe({
     window.addEventListener("resize", onResize)
     onResize()
 
-    const globe = createGlobe(canvasRef.current!, {
-      ...config,
-      width: width * 2,
-      height: width * 2,
-      onRender: (state) => {
-        if (!pointerInteracting.current) phi += 0.005
-        state.phi = phi + rs.get()
-        state.width = width * 2
-        state.height = width * 2
-      },
-    })
+    if (!canvasRef.current) return
+
+    let globe: ReturnType<typeof createGlobe> | undefined
+
+    try {
+      globe = createGlobe(canvasRef.current, {
+        ...config,
+        width: width * 2,
+        height: width * 2,
+        onRender: (state) => {
+          if (!pointerInteracting.current) phi += 0.005
+          state.phi = phi + rs.get()
+          state.width = width * 2
+          state.height = width * 2
+        },
+      })
+    } catch {
+      return
+    }
 
     setTimeout(() => (canvasRef.current!.style.opacity = "1"), 0)
     return () => {
-      globe.destroy()
+      globe?.destroy()
       window.removeEventListener("resize", onResize)
     }
   }, [rs, config])
