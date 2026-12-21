@@ -5,26 +5,26 @@ import { Separator } from "@/components/ui/separator";
 
 const footerLinks = {
   services: [
-    { href: "/services/zero-trust", label: "Zero Trust Security" },
-    { href: "/services/digital-transformation", label: "Digital Transformation" },
-    { href: "/services/advanced-it", label: "Advanced IT Solutions" },
-    { href: "/services/professional", label: "Professional Services" },
+    { href: "https://www.jayaaitsolution.com/services/zero-trust", label: "Zero Trust Security" },
+    { href: "https://www.jayaaitsolution.com/services/digital-transformation", label: "Digital Transformation" },
+    { href: "https://www.jayaaitsolution.com/services/advanced-it", label: "Advanced IT Solutions" },
+    { href: "https://www.jayaaitsolution.com/services/professional", label: "Professional Services" },
   ],
   solutions: [
-    { href: "/solutions", label: "Cloud Security" },
-    { href: "/solutions", label: "Threat Detection" },
-    { href: "/solutions", label: "Compliance" },
-    { href: "/solutions", label: "SOC Services" },
+    { href: "https://www.jayaaitsolution.com/solutions", label: "Cloud Security" },
+    { href: "https://www.jayaaitsolution.com/solutions", label: "Threat Detection" },
+    { href: "https://www.jayaaitsolution.com/solutions", label: "Compliance" },
+    { href: "https://www.jayaaitsolution.com/solutions", label: "SOC Services" },
   ],
   company: [
-    { href: "/about", label: "About Us" },
-    { href: "/team", label: "Our Team" },
-    { href: "/blogs", label: "Blog" },
-    { href: "/clients-partners", label: "Clients & Partners" },
+    { href: "https://www.jayaaitsolution.com/about", label: "About Us" },
+    { href: "https://www.jayaaitsolution.com/team", label: "Our Team" },
+    { href: "https://www.jayaaitsolution.com/blogs", label: "Blog" },
+    { href: "https://www.jayaaitsolution.com/clients-partners", label: "Clients & Partners" },
   ],
   legal: [
-    { href: "/privacy-policy", label: "Privacy Policy" },
-    { href: "/terms-of-service", label: "Terms of Service" },
+    { href: "https://www.jayaaitsolution.com/privacy-policy", label: "Privacy Policy" },
+    { href: "https://www.jayaaitsolution.com/terms-of-service", label: "Terms of Service" },
   ],
 };
 
@@ -64,7 +64,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12 lg:gap-8">
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-6">
-            <Link href="/" className="flex items-center gap-2">
+            <Link href="https://www.jayaaitsolution.com/" className="flex items-center gap-2">
               <div className="relative w-40 h-12">
                 <Image
                   src="/logo-jayaa.png"
